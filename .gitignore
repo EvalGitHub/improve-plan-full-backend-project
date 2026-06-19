@@ -1,0 +1,12 @@
+**/mvnw
+**/mvnw.cmd
+**/.mvm
+
+**/target/**
+
+**/.gradle/**
+**/.gradlew
+.idea/**
+
+**/.gitignore
+
