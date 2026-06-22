@@ -5,8 +5,13 @@
 **/target/**
 
 **/.gradle/**
-**/.gradlew
-.idea/**
+
 
 **/.gitignore
 
+
+# ignore code copilot local index
+.idea/LocalCodeIndex/
+
+/.idea
+/.idea/
